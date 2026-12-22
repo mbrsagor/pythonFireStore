@@ -11,7 +11,7 @@ Django==5.2.20
 django-environ==0.8.1
 django-filter==21.1
 djangorestframework==3.18.2
-docutils==0.16
+docutils==0.23.1
 et-xmlfile==1.1.0
 executing==0.8.3
 ipython==8.10.0
